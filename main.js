@@ -1,7 +1,7 @@
 // OpenWeather API
 
 /* only for demo purpose, would usually hide under an environment variable
-const apiKey = '00aee0ea4202dcb23ab26549d81b2bcb';
+const apiKey = 'API_KEY';
 const apiEndpoint = 'https://api.openweathermap.org/data/2.5/weather';
 
 document.addEventListener("DOMContentLoaded", function() {
